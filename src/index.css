@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+:root {
+  /* Brand Colors - Vibrant, K12 Friendly but Professional */
+  --color-primary: #4A90E2; /* Soft Blue */
+  --color-primary-light: #7CB3F5;
+  --color-secondary: #FF9F43; /* Energetic Orange */
+  --color-secondary-light: #FFC085;
+  --color-success: #2ED573; /* Green */
+  --color-warning: #FFA502; /* Yellow/Orange */
+  --color-danger: #FF4757; /* Red */
+  
+  /* Backgrounds */
+  --color-bg-base: #F4F7FE; /* Very light blue-gray background */
+  --color-bg-panel: #FFFFFF;
+  --color-bg-glass: rgba(255, 255, 255, 0.7);
+  --color-bg-glass-dark: rgba(255, 255, 255, 0.9);
+  
+  /* Text */
+  --color-text-main: #2F3542;
+  --color-text-muted: #747D8C;
+  --color-text-light: #A4B0BE;
+  
+  /* Borders */
+  --color-border: #DFE4EA;
+  
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 8px 24px rgba(47, 53, 66, 0.08);
+  --shadow-lg: 0 16px 32px rgba(47, 53, 66, 0.12);
+  --shadow-glow: 0 0 20px rgba(74, 144, 226, 0.4);
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 9999px;
+  
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Nunito', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #333; /* Dark background for the desktop showing the tablet */
+  color: var(--color-text-main);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: var(--color-bg-glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: var(--shadow-md);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: var(--radius-pill);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-text-light);
+}
+
+/* Base Headings */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-text-main);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+button {
+  font-family: 'Nunito', sans-serif;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
